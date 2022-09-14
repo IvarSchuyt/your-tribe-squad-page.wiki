@@ -2,10 +2,10 @@
 Taakverdeling gemaakt en het concept bedacht.
 
 # 13-9-22
-## Differentiatiedag
+### Differentiatiedag
 
 
 # 14-9-22
-## Responsive design
+### Responsive design
 
 
