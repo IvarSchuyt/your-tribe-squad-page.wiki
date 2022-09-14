@@ -7,5 +7,5 @@ Begonnen met het coderen van de site. Verschillende manieren bedacht om de site 
 
 # 14-9-22
 ### Responsive design
-
+Een hoop vooruitgang geboekt met de site. Ideeën bedacht om de site responsive te maken en een breakpoint bepaald.
 
