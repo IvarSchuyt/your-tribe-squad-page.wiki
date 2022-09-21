@@ -16,7 +16,7 @@ Tijdens het ontwerpen bedachten we met z'n alle hoe het volledige plaatje eruit 
 ![image_67172865](https://user-images.githubusercontent.com/112856021/191475179-d83e424b-9314-4816-8e05-c52a0a822b7a.JPG)
 
 ## 🔨 Bouwen
-Tijdens het bouwen van de website was het in de beginfase nog een beetje experimenteren, uit vinden hoe en wat. Uiteindelijk kwamen we op een duidelijk plan.
+Tijdens het bouwen van de website was het in de beginfase nog een beetje experimenteren, uit vinden hoe en wat. Uiteindelijk kwamen we op een duidelijk plan. We zijn enigszins losjes met de taakverdeling omgegaan. Iedereen deed wat nodig was, en hielp elkaar als iemand er niet uit kwam. We waren vrij snel klaar met het bouwen van de website, en besloten het toen responsive te maken. Ook kwamen we na het responsive maken erachter dat de namen niet meer in het scherm paste als het venster kleiner werd gemaakt, dus hebben we een dropdown menu gemaakt.
 
 ## ✨ Testen
 Tijdens het testen zijn wij een fout tegengekomen waar in de dropdown de namen verdwenen, dit kwam omdat de css en de js dezelfde classes hadden waardoor bij het kleiner maken van het scherm de namen verdwenen(ook in de dropdown). Dit hebben wij verholpen door de bijbehorende classes in de juiste divjes te zetten. 
