@@ -5,6 +5,13 @@ Vooraf hebben we het FDND Team Canvas ingevuld. Hierin hebben we onder andere on
 > Onze team canvas
 
 ## 🎨 Ontwerp
+Tijdens het ontwerpen bedachten we met z'n alle hoe het volledige plaatje eruit zou moeten zien. Dit deden we doormiddel van een schets te maken met de bijhorende realisatie van Html, css en js. Doordat we van te voren al bedacht hadden wat de breakdown, de properties en de selectoren zou zijn werd het voor ons makkelijker en sneller om het project daarna te bouwen.
+
+![image_67138817](https://user-images.githubusercontent.com/112856021/191475149-2a14acb2-89bb-4504-969a-ad771d8a5563.JPG)
+
+![image_67146753](https://user-images.githubusercontent.com/112856021/191475167-90f748db-2ed3-4205-8456-5c251c305748.JPG)
+
+![image_67172865](https://user-images.githubusercontent.com/112856021/191475179-d83e424b-9314-4816-8e05-c52a0a822b7a.JPG)
 
 ## 🔨 Bouwen
 
