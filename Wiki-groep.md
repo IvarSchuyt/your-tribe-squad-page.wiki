@@ -1,9 +1,9 @@
 ## 👀 Analyse
 
-##🎨 Ontwerp
+## 🎨 Ontwerp
 
-##🔨 Bouwen
+## 🔨 Bouwen
 
-##✨ Testen
+## ✨ Testen
 
-##💻 Integreren
+## 💻 Integreren
