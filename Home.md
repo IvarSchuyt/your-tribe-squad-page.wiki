@@ -1,1 +1,5 @@
-Welcome to the your-tribe-squad-page wiki!
+Welkom bij onze squad-page wiki!
+
+# Analyse
+
+
