@@ -1,3 +1,5 @@
+Welkom op onze gezamenlijke Wiki!
+
 ## 👀 Analyse
 Vooraf hebben we het FDND Team Canvas ingevuld. Hierin hebben we onder andere onze doelen vastgesteld en een taakverdeling gemaakt op basis van onze kennis en kunde.
 
@@ -25,7 +27,4 @@ Ook waren wij er achter gekomen dat de site nog niet responsive was. Dit hebben 
 Wij hebben de pagina live op github staan.
 https://ivarschuyt.github.io/your-tribe-squad-page/
 
-
 ![Visitekaartje-overzicht](https://user-images.githubusercontent.com/112856021/191473017-ed98d424-da14-45cd-ad39-3769fe9cc7fa.png)
-
-
