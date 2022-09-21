@@ -1,0 +1,1 @@
+https://ivarschuyt.github.io/your-tribe-squad-page/
