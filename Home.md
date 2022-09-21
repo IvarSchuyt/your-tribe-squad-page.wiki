@@ -1,5 +1,4 @@
-Welkom bij onze squad-page wiki!
-
-
+[Wiki-Ivar] 
+[Wiki-Groep]
 
 
