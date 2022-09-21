@@ -1,1 +1,9 @@
-asasasbdasdsdas
+## 👀 Analyse
+
+##🎨 Ontwerp
+
+##🔨 Bouwen
+
+##✨ Testen
+
+##💻 Integreren
