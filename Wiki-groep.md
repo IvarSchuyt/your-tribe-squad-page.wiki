@@ -15,3 +15,8 @@ Ook waren wij er achter gekomen dat de site nog niet responsive was. Dit hebben 
 
 Wij hebben de pagina live op github staan.
 https://ivarschuyt.github.io/your-tribe-squad-page/
+
+
+![Visitekaartje-overzicht](https://user-images.githubusercontent.com/112856021/191473017-ed98d424-da14-45cd-ad39-3769fe9cc7fa.png)
+
+
