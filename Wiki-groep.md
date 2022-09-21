@@ -1,4 +1,7 @@
 ## 👀 Analyse
+Vooraf hebben we het FDND Team Canvas ingevuld. Hierin hebben we onder andere onze doelen vastgesteld en een taakverdeling gemaakt op basis van onze kennis en kunde.
+
+![IMG_9236](https://user-images.githubusercontent.com/55235748/191472831-4c892175-35cc-48c7-8073-1f2afb371de1.jpg)
 
 ## 🎨 Ontwerp
 
