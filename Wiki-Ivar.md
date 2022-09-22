@@ -1,4 +1,4 @@
-# 12-9-22
+# team canvas
 Taakverdeling gemaakt en het concept bedacht.
 
 # 13-9-22
